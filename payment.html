@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Payment</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="payment.css">
+</head>
+<body>
+
+<div class="payment-box">
+    <h2>Төлбөрийн мэдээлэл</h2>
+
+    <p><strong>Бараа:</strong> <span id="product"></span></p>
+    <p><strong>Үнэ:</strong> $<span id="price"></span></p>
+
+    <input type="text" placeholder="Картын дугаар">
+    <input type="text" placeholder="MM/YY">
+    <input type="text" placeholder="CVC">
+
+    <button onclick="pay()">Төлбөр төлөх</button>
+</div>
+
+<script>
+document.getElementById("product").innerText =
+    localStorage.getItem("product");
+
+document.getElementById("price").innerText =
+    localStorage.getItem("price");
+
+function pay() {
+    alert("🎉 Төлбөр амжилттай!");
+    window.location.href = "main.html";
+}
+</script>
+
+</body>
+</html>

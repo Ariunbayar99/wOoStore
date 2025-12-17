@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>FAQ - wOoShop</title>
+<link rel="stylesheet" href="faq.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="main.html" class="logo">🎄wOoShop</a>
+</header>
+
+<section class="faq-section">
+<h1>Түгээмэл асуултууд (FAQ)</h1>
+
+<button class="accordion">1. Захиалга хэрхэн хийх вэ?</button>
+<div class="panel">
+<p>Бараандаа "Add to Cart" дараад Cart хэсэгт ороод Checkout формыг бөглөж захиалгаа баталгаажуулна.</p>
+</div>
+
+<button class="accordion">2. Төлбөрийг ямар аргаар хийх боломжтой вэ?</button>
+<div class="panel">
+<p>Банкны картаар (Visa, Mastercard), Mobile banking/QR, Cash on Delivery (хүргэлтийн үед бэлэн) зэрэг аргуудыг ашиглаж болно.</p>
+</div>
+
+<button class="accordion">3. Захиалга хэд хоногт ирэх вэ?</button>
+<div class="panel">
+<p>Ерөнхийдөө 2–7 ажлын өдөр дотор хүргэлт хийгдэнэ. Бүс, улирал болон ачааллаас хамаарч өөрчлөгдөж болно.</p>
+</div>
+
+<button class="accordion">4. Барааг буцаах эсвэл солиулах боломжтой юу?</button>
+<div class="panel">
+<p>Бараа гэмтэлтэй эсвэл буруу загвар ирсэн бол 7 хоногийн дотор буцааж эсвэл солиулах боломжтой.</p>
+</div>
+
+<button class="accordion">5. Хөдөө орон нутгаар захиалж болох уу?</button>
+<div class="panel">
+<p>Тийм, бид Монгол даяар хүргэлт хийдэг. Хөдөө захиалгын хугацаа хотын доторх хугацаанаас урт байж болно.</p>
+</div>
+
+<button class="accordion">6. Миний захиалга дууссан бол яах вэ?</button>
+<div class="panel">
+<p>Sold out буюу дууссан бараанд Back in Stock мэдэгдэл ашиглах эсвэл имэйлээр мэдээлэл авна.</p>
+</div>
+
+<button class="accordion">7. Захиалгын мэдээлэл ирэх үү?</button>
+<div class="panel">
+<p>Захиалга амжилттай болсны дараа систем автоматаар имэйл эсвэл мессеж илгээх болно.</p>
+</div>
+
+<button class="accordion">8. Би буруу хаяг өгсөн бол?</button>
+<div class="panel">
+<p>Хүргэлт хийхээс өмнө шууд имэйл эсвэл чат дэмжлэгээр хаягаа засварлаж болно.</p>
+</div>
+
+<button class="accordion">9. Үнэ яагаад өөр дэлгүүрээс ялгаатай байна вэ?</button>
+<div class="panel">
+<p>Онлайн shop‑ууд нь акц, багц хямдралтай учир үнэ ялгаатай байж болно.</p>
+</div>
+
+<button class="accordion">10. Борлуулалтын дараах тусламж авах боломжтой юу?</button>
+<div class="panel">
+<p>support@shop.mn эсвэл +976 1234 5678 руу холбогдож болно.</p>
+</div>
+
+</section>
+
+<script>
+// Accordion script
+const acc = document.getElementsByClassName("accordion");
+for(let i=0;i<acc.length;i++){
+    acc[i].addEventListener("click", function(){
+        this.classList.toggle("active");
+        const panel = this.nextElementSibling;
+        if(panel.style.maxHeight){
+            panel.style.maxHeight = null;
+        }else{
+            panel.style.maxHeight = panel.scrollHeight + "px";
+        }
+    });
+}
+</script>
+
+</body>
+</html>
